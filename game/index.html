@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Duels — a card duel against the Ash Warden</title>
+<link rel="stylesheet" href="src/table.css">
+</head>
+<body>
+<main id="table" aria-label="Emberfall Duels card table">
+  <header id="scorebar"></header>
+  <section id="warden-zone" aria-label="The Ash Warden"></section>
+  <section id="middle">
+    <div id="banner" role="status"></div>
+    <div id="log" aria-label="Duel log"></div>
+    <button id="end-turn" type="button">End Turn <span>E</span></button>
+  </section>
+  <section id="player-zone" aria-label="Your hand"></section>
+  <div id="overlay"></div>
+  <div id="floaters"></div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
